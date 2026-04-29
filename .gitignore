@@ -1,0 +1,55 @@
+# --- Go build artifacts ---
+# 命令工具编译产物（cmd/seed-local-kv 等）
+/bin/seed-local-kv
+/bin/dump-local-kv
+/bin/local-kv-gm
+# 兼容根目录或 cmd/ 子目录里直接 go build 出的同名二进制
+/seed-local-kv
+/dump-local-kv
+/local-kv-gm
+/cmd/*/seed-local-kv
+/cmd/*/dump-local-kv
+/example/*/local-kv-gm
+
+# 任意位置编译产物
+*.exe
+*.test
+*.out
+/dist/
+/build/
+
+# Go 工具生成
+/coverage.out
+/coverage.html
+
+# Go vendor（如启用再考虑入库）
+# vendor/
+
+# --- 项目数据 ---
+# 加密 KV 文件：含密钥密文，严禁入库
+*.gmkv
+local.gmkv
+
+# 历史国密配置（如重新出现）
+kms-config.properties
+local-kms.p12
+
+# --- 本地秘密 / 调试 ---
+.env
+.env.*
+secrets/
+*.pem
+*.p12
+*.pfx
+
+# --- 操作系统/编辑器 ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+
+.cursor/

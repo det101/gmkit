@@ -1,0 +1,16 @@
+gmkit
+Copyright 2026 The gmkit Authors
+
+This product includes software developed by:
+
+  - Tongji Suri Information Technology / tjfoc community
+    https://github.com/tjfoc/gmsm
+    Licensed under the BSD 3-Clause License.
+
+  - The Go Authors (golang.org/x/crypto)
+    https://pkg.go.dev/golang.org/x/crypto
+    Licensed under the BSD 3-Clause License.
+
+The above third-party libraries are redistributed only as Go module
+dependencies; no source code from those projects is bundled in this
+repository.
